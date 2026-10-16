@@ -23,7 +23,7 @@ const App = () => {
   }, []);
 
   const HandelLogin = (email, password) => {
-    if (email === "admin@me.com" && password === "123") {
+    if (email === "ram@gmail.com" && password === "123") {
       const adminData = { name: "Admin", email: "admin@me.com" };
       setUser("admin");
       setLoggedInUserdata(adminData);
